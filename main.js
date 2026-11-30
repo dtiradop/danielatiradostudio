@@ -8,6 +8,21 @@
      ============================================================ */
   const CORREO_DESTINO = 'hola@danielatiradostudio.com';
 
+  const EN = document.documentElement.lang === 'en';
+  const T = EN ? {
+    all: 'All', close: 'Close menu', open: 'Open menu', site: 'Website of ', sending: 'Sending…',
+    ok: 'Thank you! We got your message and will reply within 24 business hours.',
+    err: 'We couldn’t send your message. Reach us on <a href="https://wa.me/573226258475" target="_blank" rel="noopener">WhatsApp</a> or at ',
+    subject: 'New website inquiry (EN): '
+  } : {
+    all: 'Todos', close: 'Cerrar menú', open: 'Abrir menú', site: 'Sitio web de ', sending: 'Enviando…',
+    ok: '¡Gracias! Recibimos tu mensaje y te escribimos en menos de 24 horas hábiles.',
+    err: 'No pudimos enviar el mensaje. Escríbenos por <a href="https://wa.me/573226258475" target="_blank" rel="noopener">WhatsApp</a> o a ',
+    subject: 'Nuevo contacto web: '
+  };
+  // Campos del proyecto según idioma (usa *_en si existe)
+  const L = (p, k) => (EN && p[k + '_en']) || p[k];
+
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const nav = document.querySelector('.nav');
   const toggle = document.querySelector('.nav__toggle');
@@ -16,7 +31,7 @@
   toggle.addEventListener('click', () => {
     const open = nav.classList.toggle('open');
     toggle.setAttribute('aria-expanded', open);
-    toggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+    toggle.setAttribute('aria-label', open ? T.close : T.open);
   });
   document.querySelectorAll('.nav__menu a').forEach(a =>
     a.addEventListener('click', () => { nav.classList.remove('open'); toggle.setAttribute('aria-expanded', false); })
@@ -35,13 +50,13 @@
 
   // ---------- Portafolio ----------
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  // Si un proyecto no tiene captura propia, se usa una captura automática del sitio en vivo
+  const shot = url => 'https://s0.wp.com/mshots/v1/' + encodeURIComponent(url) + '?w=1200&h=750';
   const card = (p, i) => `
     <a class="project reveal" style="--d:${(i % 2) * 0.1}s" href="${esc(p.url)}" target="_blank" rel="noopener">
-      <div class="project__img">${p.imagen
-        ? `<img src="${esc(p.imagen)}" alt="Sitio web de ${esc(p.nombre)}" loading="lazy" width="1200" height="750">`
-        : `<div class="project__ph"><span class="project__ph-glyph">&lt;/&gt;</span><span class="project__ph-name">${esc(p.nombre)}</span><span class="project__ph-url">${esc(p.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</span></div>`}</div>
-      <div class="project__meta"><h3>${esc(p.nombre)}</h3><span class="tags"><span class="tag tag--brand">${esc(p.plataforma)}</span><span class="tag">${esc(p.pais)} · ${esc(p.categoria)}</span></span></div>
-      <p>${esc(p.descripcion)}</p>
+      <div class="project__img"><div class="project__ph"><span class="project__ph-glyph">&lt;/&gt;</span><span class="project__ph-name">${esc(p.nombre)}</span><span class="project__ph-url">${esc(p.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</span></div><img class="project__shot" src="${esc(p.imagen || shot(p.url))}" alt="${T.site}${esc(p.nombre)}" loading="lazy" width="1200" height="750" onerror="this.remove()"></div>
+      <div class="project__meta"><h3>${esc(p.nombre)}</h3><span class="tags"><span class="tag tag--brand">${esc(p.plataforma)}</span><span class="tag">${esc(L(p,'pais'))} · ${esc(L(p,'categoria'))}</span></span></div>
+      <p>${esc(L(p,'descripcion'))}</p>
     </a>`;
 
   const data = window.PORTAFOLIO || [];
@@ -53,13 +68,13 @@
   const grid = document.querySelector('[data-portfolio="all"]');
   const filters = document.getElementById('filters');
   if (grid && filters) {
-    const cats = ['Todos', ...new Set(data.map(p => p.categoria))];
-    const count = c => c === 'Todos' ? data.length : data.filter(p => p.categoria === c).length;
+    const cats = [T.all, ...new Set(data.map(p => L(p,'categoria')))];
+    const count = c => c === T.all ? data.length : data.filter(p => L(p,'categoria') === c).length;
     filters.innerHTML = cats.map(c =>
-      `<button type="button" class="filter" data-cat="${esc(c)}" aria-pressed="${c === 'Todos'}">${esc(c)}<span class="count">${count(c)}</span></button>`
+      `<button type="button" class="filter" data-cat="${esc(c)}" aria-pressed="${c === T.all}">${esc(c)}<span class="count">${count(c)}</span></button>`
     ).join('');
     const render = cat => {
-      const list = cat === 'Todos' ? data : data.filter(p => p.categoria === cat);
+      const list = cat === T.all ? data : data.filter(p => L(p,'categoria') === cat);
       grid.innerHTML = list.map(card).join('');
       grid.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
       document.getElementById('empty').classList.toggle('hidden', list.length > 0);
@@ -70,7 +85,7 @@
       filters.querySelectorAll('.filter').forEach(x => x.setAttribute('aria-pressed', x === b));
       render(b.dataset.cat);
     });
-    render('Todos');
+    render(T.all);
   }
 
   observe(document);
@@ -123,7 +138,7 @@
       const payload = Object.fromEntries(fd.entries());
       delete payload._honey;
       Object.assign(payload, {
-        _subject: `Nuevo contacto web: ${payload.nombre} — ${payload.servicio}`,
+        _subject: `${T.subject}${payload.nombre} — ${payload.servicio}`,
         _replyto: payload.email,
         _template: 'table',
         _captcha: 'false'
@@ -132,7 +147,7 @@
       form.classList.add('is-sending');
       const btn = form.querySelector('button[type="submit"]');
       const label = btn.innerHTML;
-      btn.textContent = 'Enviando…';
+      btn.textContent = T.sending;
       try {
         const res = await fetch(`https://formsubmit.co/ajax/${CORREO_DESTINO}`, {
           method: 'POST',
@@ -142,9 +157,9 @@
         const json = await res.json().catch(() => ({}));
         if (!res.ok || json.success === 'false' || json.success === false) throw new Error(json.message || 'Error');
         form.reset();
-        show('ok', '¡Gracias! Recibimos tu mensaje y te escribimos en menos de 24 horas hábiles.');
+        show('ok', T.ok);
       } catch (err) {
-        show('error', 'No pudimos enviar el mensaje. Escríbenos por <a href="https://wa.me/573226258475" target="_blank" rel="noopener">WhatsApp</a> o a <a href="mailto:' + CORREO_DESTINO + '">' + CORREO_DESTINO + '</a>.');
+        show('error', T.err + '<a href="mailto:' + CORREO_DESTINO + '">' + CORREO_DESTINO + '</a>.');
       } finally {
         form.classList.remove('is-sending');
         btn.innerHTML = label;

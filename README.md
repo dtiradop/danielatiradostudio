@@ -6,6 +6,7 @@ Sitio estático (HTML + CSS + JS, sin dependencias ni build) listo para GitHub y
 index.html      Home (una sola página)
 portafolio.html Página de portafolio con filtros
 daniela.html    Página personal con la hoja de vida (PDFs en assets/cv/)
+en/             Versión en inglés: index.html, portfolio.html, about.html
 portfolio-data.js  Lista de proyectos (aquí se agregan webs nuevas)
 styles.css      Estilos, animaciones y responsive
 main.js         Menú móvil, animaciones al hacer scroll, contadores, parallax
@@ -49,6 +50,8 @@ Si quieres recibirlo en otro correo, cambia `CORREO_DESTINO` al inicio de `main.
 **Domain management → Add a domain** → `danielatiradostudio.com`, y sigue las instrucciones de DNS (Netlify activa HTTPS automáticamente).
 
 ## Editar contenido
+
+- **Versión en inglés:** los textos en inglés viven en `en/`. Si cambias un texto en español, cambia también su par en `en/`. Los proyectos usan los campos `*_en` de `portfolio-data.js`.
 
 - Textos: `index.html`.
 - Colores: variables al inicio de `styles.css` (`--morado-profundo`, `--morado`, `--rosa`…).

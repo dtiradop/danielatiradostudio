@@ -388,3 +388,31 @@ select.input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xml
 .project__ph-name{position:relative;font:700 clamp(24px,2.4vw,34px)/1.1 var(--font-mono);letter-spacing:var(--tracking)}
 .project__ph-url{position:relative;font:400 14px/20px var(--font-mono);color:var(--rosa)}
 .cv-hero .display{font-size:clamp(38px,4.6vw,62px)}
+
+html[lang="en"] .project__img::after{content:"Visit website →"}
+/* Selector de idioma */
+.lang{display:inline-flex;align-items:center;border:1.5px solid var(--border);border-radius:var(--radius-full);overflow:hidden;font:700 13px/1 var(--font-mono)}
+.lang a,.lang span{padding:8px 12px;min-height:36px;display:inline-flex;align-items:center;text-decoration:none!important}
+.lang span{background:var(--ink);color:var(--blanco)}
+.lang a{color:var(--ink)}
+.lang a:hover{background:var(--surface-soft)}
+.nav__menu{gap:var(--space-6)}
+.nav__menu a{white-space:nowrap}
+@media (max-width:1240px) and (min-width:1081px){.nav__menu{gap:var(--space-4);font-size:14px}}
+
+.project__img .project__shot{position:absolute;inset:0;z-index:1}
+
+/* Cursos */
+.course{background:var(--surface);border-radius:var(--radius-md);padding:var(--space-8);display:flex;flex-direction:column;gap:var(--space-3);position:relative;overflow:hidden;transition:box-shadow .25s var(--ease),transform .25s var(--ease)}
+.course:hover{box-shadow:var(--shadow-card);transform:translateY(-4px)}
+.course__glyph{position:absolute;right:-6px;top:-18px;font:700 96px/1 var(--font-mono);color:var(--rosa);opacity:.7;pointer-events:none}
+.course__kicker{font:700 13px/18px var(--font-mono);color:var(--brand);text-transform:lowercase;position:relative}
+.course h3{font-size:24px;line-height:30px;position:relative;max-width:85%}
+.course__desc{color:var(--ink-muted);font-size:15px;line-height:24px;flex:1}
+.course .tl__tags li{background:var(--surface-soft)}
+.course__cta{align-self:flex-start;margin-top:var(--space-2)}
+.course:nth-child(2){background:var(--surface-inverse)}
+.course:nth-child(2) h3{color:var(--blanco)}.course:nth-child(2) .course__desc{color:var(--rosa)}
+.course:nth-child(2) .course__kicker{color:var(--rosa)}.course:nth-child(2) .course__glyph{color:var(--morado)}
+.course:nth-child(2) .tl__tags li{background:rgba(255,255,255,.1);color:var(--blanco)}
+.course:nth-child(2) .course__cta{background:var(--rosa);color:var(--morado-profundo)}

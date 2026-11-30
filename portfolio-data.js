@@ -3,6 +3,7 @@
    Para sumar un proyecto: copia un bloque { ... }, cambia los
    datos y guarda la captura en /assets/portafolio/ (webp, 1200 px
    de ancho). Con "destacado: true" también sale en el home.
+   Los campos *_en son la versión en inglés (si faltan, se usa el español).
    ========================================================== */
 window.PORTAFOLIO = [
   {
@@ -13,6 +14,9 @@ window.PORTAFOLIO = [
     categoria: "Joyería",
     plataforma: "Shopify",
     descripcion: "Alta joyería con diamantes de laboratorio en oro de 18k, Madrid.",
+    pais_en: "Spain",
+    categoria_en: "Jewelry",
+    descripcion_en: "Fine jewelry with lab-grown diamonds set in 18k gold, Madrid.",
     destacado: true
   },
   {
@@ -23,6 +27,9 @@ window.PORTAFOLIO = [
     categoria: "Joyería",
     plataforma: "Shopify",
     descripcion: "Diamantes de laboratorio certificados IGI y GIA, con catálogo filtrable en tiempo real.",
+    pais_en: "Spain",
+    categoria_en: "Jewelry",
+    descripcion_en: "IGI- and GIA-certified lab-grown diamonds, with a catalog you can filter in real time.",
     destacado: true
   },
   {
@@ -33,6 +40,9 @@ window.PORTAFOLIO = [
     categoria: "Moda",
     plataforma: "Shopify",
     descripcion: "Moda femenina con alma hispana, nacida en Estados Unidos.",
+    pais_en: "USA",
+    categoria_en: "Fashion",
+    descripcion_en: "Women’s fashion with a Hispanic soul, born in the United States.",
     destacado: true
   },
   {
@@ -43,6 +53,9 @@ window.PORTAFOLIO = [
     categoria: "Hogar",
     plataforma: "Shopify",
     descripcion: "Velas aromáticas y perfumes para el hogar, hechos a mano en Colombia.",
+    pais_en: "Colombia",
+    categoria_en: "Home",
+    descripcion_en: "Scented candles and home fragrances, handmade in Colombia.",
     destacado: true
   },
   {
@@ -53,6 +66,9 @@ window.PORTAFOLIO = [
     categoria: "Belleza",
     plataforma: "Shopify",
     descripcion: "Ecommerce de skincare y maquillaje coreano, con venta al detal y mayoreo.",
+    pais_en: "Mexico",
+    categoria_en: "Beauty",
+    descripcion_en: "Korean skincare and makeup ecommerce, with retail and wholesale sales.",
     destacado: false
   },
   {
@@ -63,6 +79,9 @@ window.PORTAFOLIO = [
     categoria: "Turismo",
     plataforma: "WordPress",
     descripcion: "Sitio web para hotel, pensado para mostrar habitaciones y facilitar reservas.",
+    pais_en: "Colombia",
+    categoria_en: "Hospitality",
+    descripcion_en: "Hotel website built to showcase rooms and make booking easy.",
     destacado: false
   },
   {
@@ -73,6 +92,9 @@ window.PORTAFOLIO = [
     categoria: "Organizaciones",
     plataforma: "WordPress",
     descripcion: "Sitio de la alianza de más de 120 organizaciones que se oponen al fracking en Colombia.",
+    pais_en: "Colombia",
+    categoria_en: "Nonprofits",
+    descripcion_en: "Website for the alliance of 120+ organizations opposing fracking in Colombia.",
     destacado: false
   },
   {
@@ -83,6 +105,152 @@ window.PORTAFOLIO = [
     categoria: "Organizaciones",
     plataforma: "WordPress",
     descripcion: "Proyecto de periodismo digital que documenta el legado del Ministerio de Igualdad y Equidad.",
+    pais_en: "Colombia",
+    categoria_en: "Nonprofits",
+    descripcion_en: "Digital journalism project documenting the legacy of Colombia’s Ministry of Equality.",
+    destacado: false
+  },
+  {
+    nombre: "MP Patricia Mejía",
+    url: "https://mppatriciamejia.com/",
+    imagen: "",
+    pais: "Colombia",
+    categoria: "Calzado y marroquinería",
+    plataforma: "Shopify",
+    descripcion: "Calzado y bolsos de lujo hechos a mano en Medellín. Tienda en Shopify con estrategia SEO y páginas de marca.",
+    pais_en: "Colombia",
+    categoria_en: "Footwear & leather goods",
+    descripcion_en: "Handmade luxury shoes and bags from Medellín. Shopify store with an SEO strategy and brand pages.",
+    destacado: false
+  },
+  {
+    nombre: "Flor Amazona",
+    url: "https://floramazona.com/",
+    imagen: "",
+    pais: "Colombia",
+    categoria: "Moda",
+    plataforma: "Shopify",
+    descripcion: "Moda de playa y resort: bikinis, pareos, sombreros y joyería artesanal.",
+    pais_en: "Colombia",
+    categoria_en: "Fashion",
+    descripcion_en: "Beach and resort wear: bikinis, sarongs, hats and handcrafted jewelry.",
+    destacado: false
+  },
+  {
+    nombre: "Nuvella Shoes",
+    url: "https://nuvellashoes.com/",
+    imagen: "",
+    pais: "Colombia",
+    categoria: "Calzado y marroquinería",
+    plataforma: "Shopify",
+    descripcion: "Rediseño de la tienda de botas y calzado femenino hecho a mano, con secciones a medida para generar confianza y vender más.",
+    pais_en: "Colombia",
+    categoria_en: "Footwear & leather goods",
+    descripcion_en: "Redesign of a handmade women’s boots and footwear store, with custom sections built to earn trust and sell more.",
+    destacado: false
+  },
+  {
+    nombre: "Old Western",
+    url: "https://oldwesternbrand.com/",
+    imagen: "",
+    pais: "Internacional",
+    categoria: "Moda",
+    plataforma: "Shopify",
+    descripcion: "Marca de estilo de vida western con más de 150 productos: moda, accesorios, hogar y cosmética, con secciones a medida.",
+    pais_en: "International",
+    categoria_en: "Fashion",
+    descripcion_en: "Western lifestyle brand with 150+ products across fashion, accessories, home and beauty, built with custom sections.",
+    destacado: false
+  },
+  {
+    nombre: "X'Olio",
+    url: "https://xolio.us/",
+    imagen: "",
+    pais: "EE. UU.",
+    categoria: "Belleza",
+    plataforma: "Shopify",
+    descripcion: "Elixires de skincare italianos para el mercado de EE. UU. Rebuild completo enfocado en conversión.",
+    pais_en: "USA",
+    categoria_en: "Beauty",
+    descripcion_en: "Italian skincare elixirs for the US market. A full conversion-focused rebuild.",
+    destacado: false
+  },
+  {
+    nombre: "Narciso de los Andes",
+    url: "https://narcisodelosandes.com/",
+    imagen: "",
+    pais: "Colombia",
+    categoria: "Bienestar",
+    plataforma: "Shopify",
+    descripcion: "Loción corporal con CBD, árnica y alcanfor del Quindío, con home, distribuidores y carrito con promociones.",
+    pais_en: "Colombia",
+    categoria_en: "Wellness",
+    descripcion_en: "Body lotion with CBD, arnica and camphor from Quindío, with home, distributor pages and a promo cart.",
+    destacado: false
+  },
+  {
+    nombre: "Levita",
+    url: "https://levitashop.co/",
+    imagen: "",
+    pais: "Colombia",
+    categoria: "Moda",
+    plataforma: "Shopify",
+    descripcion: "Tienda online con ficha de producto diseñada a medida.",
+    pais_en: "Colombia",
+    categoria_en: "Fashion",
+    descripcion_en: "Online store with a custom-designed product page.",
+    destacado: false
+  },
+  {
+    nombre: "Miel Natural Beauty",
+    url: "https://mielnaturalbeauty.com/",
+    imagen: "",
+    pais: "México",
+    categoria: "Belleza",
+    plataforma: "Shopify",
+    descripcion: "Shampoo herbal 3 en 1 que lava, tiñe y acondiciona para cubrir canas, con envíos a todo México.",
+    pais_en: "Mexico",
+    categoria_en: "Beauty",
+    descripcion_en: "Herbal 3-in-1 shampoo that washes, dyes and conditions to cover gray hair, shipping across Mexico.",
+    destacado: false
+  },
+  {
+    nombre: "Amaral Spa",
+    url: "https://amaralspa.co/",
+    imagen: "",
+    pais: "Colombia",
+    categoria: "Bienestar",
+    plataforma: "WordPress",
+    descripcion: "Sitio para spa en Medellín con sus categorías de tratamientos y agendamiento por WhatsApp.",
+    pais_en: "Colombia",
+    categoria_en: "Wellness",
+    descripcion_en: "Website for a Medellín spa, with its treatment categories and WhatsApp booking.",
+    destacado: false
+  },
+  {
+    nombre: "Hotel Colinas de San Antonio",
+    url: "https://hcolinasdesanantonio.com/",
+    imagen: "",
+    pais: "Colombia",
+    categoria: "Turismo",
+    plataforma: "WordPress",
+    descripcion: "Sitio web del hotel boutique en el barrio San Antonio de Cali.",
+    pais_en: "Colombia",
+    categoria_en: "Hospitality",
+    descripcion_en: "Website for a boutique hotel in Cali’s San Antonio neighborhood.",
+    destacado: false
+  },
+  {
+    nombre: "SUMA KVA",
+    url: "https://sumakva.com.co/",
+    imagen: "",
+    pais: "Colombia",
+    categoria: "Industria",
+    plataforma: "WordPress",
+    descripcion: "Soluciones eléctricas en media y baja tensión: servicios, suministros, proyectos y sectores, con captación de solicitudes.",
+    pais_en: "Colombia",
+    categoria_en: "Industrial",
+    descripcion_en: "Medium- and low-voltage electrical solutions: services, supplies, projects and industries, with lead capture.",
     destacado: false
   }
 ];

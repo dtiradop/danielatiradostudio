@@ -16,3 +16,13 @@
   from = "/portafolio"
   to = "/portafolio.html"
   status = 200
+
+[[redirects]]
+  from = "/en/portfolio"
+  to = "/en/portfolio.html"
+  status = 200
+
+[[redirects]]
+  from = "/en/about"
+  to = "/en/about.html"
+  status = 200
