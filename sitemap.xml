@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://danielatiradostudio.com/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://danielatiradostudio.com/"/>
+  </url>
+  <url>
+    <loc>https://danielatiradostudio.com/en/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://danielatiradostudio.com/"/>
+  </url>
+  <url>
+    <loc>https://danielatiradostudio.com/portafolio</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/portafolio"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/portfolio"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://danielatiradostudio.com/portafolio"/>
+  </url>
+  <url>
+    <loc>https://danielatiradostudio.com/en/portfolio</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/portafolio"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/portfolio"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://danielatiradostudio.com/portafolio"/>
+  </url>
+  <url>
+    <loc>https://danielatiradostudio.com/daniela</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/daniela"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://danielatiradostudio.com/daniela"/>
+  </url>
+  <url>
+    <loc>https://danielatiradostudio.com/en/about</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/daniela"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://danielatiradostudio.com/daniela"/>
+  </url>
+  <url>
+    <loc>https://danielatiradostudio.com/blog/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://danielatiradostudio.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://danielatiradostudio.com/blog/shopify-o-wordpress</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/blog/shopify-o-wordpress"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/blog/shopify-vs-wordpress"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://danielatiradostudio.com/blog/shopify-o-wordpress"/>
+  </url>
+  <url>
+    <loc>https://danielatiradostudio.com/blog/checklist-seo-shopify</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/blog/checklist-seo-shopify"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/blog/shopify-seo-checklist"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://danielatiradostudio.com/blog/checklist-seo-shopify"/>
+  </url>
+  <url>
+    <loc>https://danielatiradostudio.com/blog/ia-para-tiendas-online</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/blog/ia-para-tiendas-online"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/blog/ai-for-online-stores"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://danielatiradostudio.com/blog/ia-para-tiendas-online"/>
+  </url>
+  <url>
+    <loc>https://danielatiradostudio.com/en/blog/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://danielatiradostudio.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://danielatiradostudio.com/en/blog/shopify-vs-wordpress</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/blog/shopify-o-wordpress"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/blog/shopify-vs-wordpress"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://danielatiradostudio.com/blog/shopify-o-wordpress"/>
+  </url>
+  <url>
+    <loc>https://danielatiradostudio.com/en/blog/shopify-seo-checklist</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/blog/checklist-seo-shopify"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/blog/shopify-seo-checklist"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://danielatiradostudio.com/blog/checklist-seo-shopify"/>
+  </url>
+  <url>
+    <loc>https://danielatiradostudio.com/en/blog/ai-for-online-stores</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/blog/ia-para-tiendas-online"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/blog/ai-for-online-stores"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://danielatiradostudio.com/blog/ia-para-tiendas-online"/>
+  </url>
+</urlset>

@@ -1,0 +1,33 @@
+# Daniela Tirado Studio
+
+> Estudio de diseño web, ecommerce y marketing digital en Cali, Colombia, fundado y dirigido por Daniela Tirado (Ingeniera Multimedia, Shopify Partner). Crea tiendas Shopify, sitios WordPress/WooCommerce, landing pages, SEO, automatizaciones y estrategias de marketing digital para marcas de Colombia, México, España y Estados Unidos. Sitio en español e inglés.
+
+## Páginas principales
+- [Inicio](https://danielatiradostudio.com/): servicios, proyectos destacados, proceso, cursos y preguntas frecuentes.
+- [Portafolio](https://danielatiradostudio.com/portafolio): tiendas Shopify y sitios WordPress construidos por el estudio.
+- [Sobre Daniela Tirado](https://danielatiradostudio.com/daniela): experiencia, formación y enfoque de marketing digital 360°.
+- [Blog](https://danielatiradostudio.com/blog/): guías sobre Shopify, WordPress, SEO e inteligencia artificial para ecommerce.
+
+## English
+- [Home](https://danielatiradostudio.com/en/)
+- [Portfolio](https://danielatiradostudio.com/en/portfolio)
+- [About Daniela Tirado](https://danielatiradostudio.com/en/about)
+- [Blog](https://danielatiradostudio.com/en/blog/)
+
+## Servicios
+- Diseño y desarrollo de tiendas Shopify (temas y secciones a medida)
+- Sitios web en WordPress y WooCommerce
+- Landing pages para campañas de Meta Ads y Google Ads
+- SEO técnico y optimización de conversión (CRO)
+- Automatizaciones: Shopify Flow, Klaviyo, integraciones API, Siigo + Shopify
+- Marketing digital y pauta
+
+## Cursos
+- Tu primera tienda en Shopify
+- Shopify con IA
+- Dropshipping con IA
+
+## Contacto
+- Correo: hola@danielatiradostudio.com
+- WhatsApp: +57 322 625 8475
+- Ubicación: Cali, Colombia

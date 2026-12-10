@@ -10,7 +10,13 @@ en/             Versión en inglés: index.html, portfolio.html, about.html
 portfolio-data.js  Lista de proyectos (aquí se agregan webs nuevas)
 styles.css      Estilos, animaciones y responsive
 main.js         Menú móvil, animaciones al hacer scroll, contadores, parallax
-netlify.toml    Configuración de Netlify (headers y caché)
+netlify.toml    Configuración de Netlify (build, headers, caché y redirecciones)
+tools/build.py  Genera SEO, menú, footer, portafolio, blog y sitemap (Netlify lo corre solo)
+tools/og.py     Genera las imágenes para compartir en redes (assets/og/)
+content/        Artículos del blog (es/ y en/) y preguntas frecuentes
+blog/, en/blog/ Blog generado (no editar a mano: se regenera)
+analytics-config.js  Aquí va tu ID de Google Analytics
+SEO-GUIA.md     Guía de SEO: qué está hecho y qué activar
 assets/         Logo, ilustraciones y capturas de proyectos (webp)
 ```
 
@@ -32,7 +38,7 @@ git push -u origin main
 
 1. Entra a app.netlify.com → **Add new site → Import an existing project → GitHub**.
 2. Elige el repositorio.
-3. Build command: *(vacío)* · Publish directory: `.`
+3. Build command: `python3 tools/build.py` (ya está en netlify.toml) · Publish directory: `.`
 4. **Deploy**. Cada `git push` a `main` vuelve a publicar solo.
 
 ## 3. Formulario → correo

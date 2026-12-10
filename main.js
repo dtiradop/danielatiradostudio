@@ -20,8 +20,6 @@
     err: 'No pudimos enviar el mensaje. Escríbenos por <a href="https://wa.me/573226258475" target="_blank" rel="noopener">WhatsApp</a> o a ',
     subject: 'Nuevo contacto web: '
   };
-  // Campos del proyecto según idioma (usa *_en si existe)
-  const L = (p, k) => (EN && p[k + '_en']) || p[k];
 
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const nav = document.querySelector('.nav');
@@ -49,43 +47,30 @@
   const observe = root => root.querySelectorAll('.reveal:not(.in)').forEach(el => io ? io.observe(el) : el.classList.add('in'));
 
   // ---------- Portafolio ----------
+  // Las tarjetas vienen en el HTML (las genera tools/build.py desde portfolio-data.js),
+  // así Google las lee. Aquí solo se arman los filtros.
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  // Si un proyecto no tiene captura propia, se usa una captura automática del sitio en vivo
-  const shot = url => 'https://s0.wp.com/mshots/v1/' + encodeURIComponent(url) + '?w=1200&h=750';
-  const card = (p, i) => `
-    <a class="project reveal" style="--d:${(i % 2) * 0.1}s" href="${esc(p.url)}" target="_blank" rel="noopener">
-      <div class="project__img"><div class="project__ph"><span class="project__ph-glyph">&lt;/&gt;</span><span class="project__ph-name">${esc(p.nombre)}</span><span class="project__ph-url">${esc(p.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</span></div><img class="project__shot" src="${esc(p.imagen || shot(p.url))}" alt="${T.site}${esc(p.nombre)}" loading="lazy" width="1200" height="750" onerror="this.remove()"></div>
-      <div class="project__meta"><h3>${esc(p.nombre)}</h3><span class="tags"><span class="tag tag--brand">${esc(p.plataforma)}</span><span class="tag">${esc(L(p,'pais'))} · ${esc(L(p,'categoria'))}</span></span></div>
-      <p>${esc(L(p,'descripcion'))}</p>
-    </a>`;
-
-  const data = window.PORTAFOLIO || [];
-  const featured = document.querySelector('[data-portfolio="featured"]');
-  if (featured) {
-    featured.innerHTML = data.filter(p => p.destacado).slice(0, 4).map(card).join('');
-  }
-
   const grid = document.querySelector('[data-portfolio="all"]');
   const filters = document.getElementById('filters');
   if (grid && filters) {
-    const cats = [T.all, ...new Set(data.map(p => L(p,'categoria')))];
-    const count = c => c === T.all ? data.length : data.filter(p => L(p,'categoria') === c).length;
+    const cards = [...grid.querySelectorAll('.project')];
+    const cats = [T.all, ...new Set(cards.map(c => c.dataset.cat))];
+    const count = c => c === T.all ? cards.length : cards.filter(x => x.dataset.cat === c).length;
     filters.innerHTML = cats.map(c =>
       `<button type="button" class="filter" data-cat="${esc(c)}" aria-pressed="${c === T.all}">${esc(c)}<span class="count">${count(c)}</span></button>`
     ).join('');
-    const render = cat => {
-      const list = cat === T.all ? data : data.filter(p => L(p,'categoria') === cat);
-      grid.innerHTML = list.map(card).join('');
-      grid.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
-      document.getElementById('empty').classList.toggle('hidden', list.length > 0);
-    };
     filters.addEventListener('click', e => {
       const b = e.target.closest('.filter');
       if (!b) return;
       filters.querySelectorAll('.filter').forEach(x => x.setAttribute('aria-pressed', x === b));
-      render(b.dataset.cat);
+      let shown = 0;
+      cards.forEach(c => {
+        const on = b.dataset.cat === T.all || c.dataset.cat === b.dataset.cat;
+        c.hidden = !on;
+        if (on) { shown++; c.classList.add('in'); }
+      });
+      document.getElementById('empty').classList.toggle('hidden', shown > 0);
     });
-    render(T.all);
   }
 
   observe(document);
@@ -158,6 +143,7 @@
         if (!res.ok || json.success === 'false' || json.success === false) throw new Error(json.message || 'Error');
         form.reset();
         show('ok', T.ok);
+        document.dispatchEvent(new CustomEvent('dts:lead'));
       } catch (err) {
         show('error', T.err + '<a href="mailto:' + CORREO_DESTINO + '">' + CORREO_DESTINO + '</a>.');
       } finally {
