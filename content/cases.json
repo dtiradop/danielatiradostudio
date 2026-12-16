@@ -1,0 +1,63 @@
+{
+  "_nota": "Casos de éxito. Las métricas solo se muestran si tienen valor: llena 'valor' con datos REALES de la cuenta (ej. '4.2x', '+180%', '$12.000'). Si queda vacío, no aparece.",
+  "casos": [
+    {
+      "id": "flor-amazona",
+      "marca": "Flor Amazona",
+      "url": "https://floramazona.com/",
+      "es": {
+        "canal": "Meta Ads",
+        "tipo": "moda de playa · Shopify",
+        "resumen": "Campañas en Facebook e Instagram para una marca colombiana de moda de playa y resort que vende en línea.",
+        "reto": "Vender colecciones de temporada en un mercado muy visual y competido, sin depender solo del contenido orgánico.",
+        "hicimos": ["Estructura de campañas por etapa del embudo: descubrimiento, consideración y remarketing", "Catálogo de la tienda Shopify conectado para anuncios dinámicos", "Creativos pensados para Reels y Stories, con pruebas constantes de ganchos", "Medición de compras desde el píxel y la API de conversiones"],
+        "metricas": [
+          {"etiqueta": "retorno de la inversión (ROAS)", "valor": ""},
+          {"etiqueta": "ventas atribuidas", "valor": ""},
+          {"etiqueta": "costo por compra", "valor": ""}
+        ]
+      },
+      "en": {
+        "canal": "Meta Ads",
+        "tipo": "beachwear · Shopify",
+        "resumen": "Facebook and Instagram campaigns for a Colombian beach and resort wear brand that sells online.",
+        "reto": "Selling seasonal collections in a very visual, crowded market without relying only on organic content.",
+        "hicimos": ["Campaign structure by funnel stage: discovery, consideration and retargeting", "Shopify store catalog connected for dynamic ads", "Creatives built for Reels and Stories, with constant hook testing", "Purchase tracking with the pixel and the Conversions API"],
+        "metricas": [
+          {"etiqueta": "return on ad spend (ROAS)", "valor": ""},
+          {"etiqueta": "attributed sales", "valor": ""},
+          {"etiqueta": "cost per purchase", "valor": ""}
+        ]
+      }
+    },
+    {
+      "id": "amaral-spa",
+      "marca": "Amaral Spa",
+      "url": "https://amaralspa.co/",
+      "es": {
+        "canal": "Google Ads",
+        "tipo": "spa en Medellín · WordPress",
+        "resumen": "Campañas de búsqueda para que el spa aparezca cuando alguien en Medellín busca sus tratamientos.",
+        "reto": "Convertir búsquedas locales de alta intención en citas reales agendadas por WhatsApp.",
+        "hicimos": ["Campañas de búsqueda por categoría: faciales, corporales, relajación y bronceado", "Palabras clave locales para Medellín y su área metropolitana", "Anuncios con ubicación, llamada y enlace directo a WhatsApp", "Conversiones medidas en cada clic a WhatsApp desde la web"],
+        "metricas": [
+          {"etiqueta": "citas generadas", "valor": ""},
+          {"etiqueta": "costo por contacto", "valor": ""},
+          {"etiqueta": "tasa de clics (CTR)", "valor": ""}
+        ]
+      },
+      "en": {
+        "canal": "Google Ads",
+        "tipo": "spa in Medellín · WordPress",
+        "resumen": "Search campaigns so the spa shows up when someone in Medellín searches for its treatments.",
+        "reto": "Turning high-intent local searches into real appointments booked on WhatsApp.",
+        "hicimos": ["Search campaigns by category: facials, body treatments, relaxation and tanning", "Local keywords for Medellín and its metro area", "Ads with location, call and direct WhatsApp link extensions", "Conversions tracked on every WhatsApp click from the website"],
+        "metricas": [
+          {"etiqueta": "appointments generated", "valor": ""},
+          {"etiqueta": "cost per contact", "valor": ""},
+          {"etiqueta": "click-through rate (CTR)", "valor": ""}
+        ]
+      }
+    }
+  ]
+}

@@ -13,7 +13,7 @@ Lo que ya quedó hecho en el código y lo que te toca activar a ti (una sola vez
 - **Blog** en `/blog/` y `/en/blog/` con 3 artículos por idioma, enlazados entre sí, con el home y el portafolio.
 - **Imágenes para compartir** (Open Graph) de marca para el sitio y cada artículo.
 - **sitemap.xml**, **robots.txt**, **llms.txt** (para asistentes de IA como ChatGPT o Claude) y página **404**.
-- **Analítica lista**: solo falta pegar tu ID de Google Analytics (paso 3). Ya mide clics a WhatsApp, correo, descargas del CV y envíos del formulario.
+- **Analítica lista**: solo falta pegar tu ID de Google Analytics (paso 3). Ya mide clics a WhatsApp, correo y envíos del formulario.
 
 ## 2. Google Search Console (obligatorio · 10 min)
 

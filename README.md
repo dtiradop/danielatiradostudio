@@ -5,13 +5,14 @@ Sitio estático (HTML + CSS + JS, sin dependencias ni build) listo para GitHub y
 ```
 index.html      Home (una sola página)
 portafolio.html Página de portafolio con filtros
-daniela.html    Página personal con la hoja de vida (PDFs en assets/cv/)
+daniela.html    Página personal (experiencia y formación; sin CV descargable)
 en/             Versión en inglés: index.html, portfolio.html, about.html
 portfolio-data.js  Lista de proyectos (aquí se agregan webs nuevas)
 styles.css      Estilos, animaciones y responsive
 main.js         Menú móvil, animaciones al hacer scroll, contadores, parallax
 netlify.toml    Configuración de Netlify (build, headers, caché y redirecciones)
-tools/build.py  Genera SEO, menú, footer, portafolio, blog y sitemap (Netlify lo corre solo)
+tools/build.py  Genera TODAS las páginas ES/EN, SEO, blog y sitemap (textos de las páginas viven aquí)
+content/cases.json  Casos de éxito (Meta Ads / Google Ads) y sus métricas
 tools/og.py     Genera las imágenes para compartir en redes (assets/og/)
 content/        Artículos del blog (es/ y en/) y preguntas frecuentes
 blog/, en/blog/ Blog generado (no editar a mano: se regenera)
