@@ -6,5 +6,5 @@
    Mientras esté vacío, la web no carga ningún rastreador.
    ========================================================== */
 window.DTS_ANALYTICS = {
-  ga4: ''   // ejemplo: 'G-ABC123XYZ9'
+  ga4: 'G-3963VSGYK7'
 };
