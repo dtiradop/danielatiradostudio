@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://danielatiradostudio.com/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://danielatiradostudio.com/portafolio</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/portafolio"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/portfolio"/>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://danielatiradostudio.com/daniela</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/daniela"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/about"/>
@@ -26,11 +26,19 @@
   </url>
   <url>
     <loc>https://danielatiradostudio.com/blog/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://danielatiradostudio.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://danielatiradostudio.com/blog/google-ads-o-meta-ads</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/blog/google-ads-o-meta-ads"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/blog/google-ads-vs-meta-ads"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://danielatiradostudio.com/blog/google-ads-o-meta-ads"/>
   </url>
   <url>
     <loc>https://danielatiradostudio.com/blog/shopify-o-wordpress</loc>
@@ -58,7 +66,7 @@
   </url>
   <url>
     <loc>https://danielatiradostudio.com/en/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/"/>
@@ -66,7 +74,7 @@
   </url>
   <url>
     <loc>https://danielatiradostudio.com/en/portfolio</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/portafolio"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/portfolio"/>
@@ -74,7 +82,7 @@
   </url>
   <url>
     <loc>https://danielatiradostudio.com/en/about</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/daniela"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/about"/>
@@ -82,11 +90,19 @@
   </url>
   <url>
     <loc>https://danielatiradostudio.com/en/blog/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://danielatiradostudio.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://danielatiradostudio.com/en/blog/google-ads-vs-meta-ads</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://danielatiradostudio.com/blog/google-ads-o-meta-ads"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://danielatiradostudio.com/en/blog/google-ads-vs-meta-ads"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://danielatiradostudio.com/blog/google-ads-o-meta-ads"/>
   </url>
   <url>
     <loc>https://danielatiradostudio.com/en/blog/shopify-vs-wordpress</loc>
